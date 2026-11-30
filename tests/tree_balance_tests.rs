@@ -167,8 +167,7 @@ fn all_eight_key_insertion_orders_and_removals_preserve_the_invariant() {
 
 fn vine(count: usize, descending: bool) -> (TestTree, usize) {
     let mut tree = TestTree::new(count + 2);
-    for index in 1..=count {
-        let node = &mut tree.nodes[index];
+    for (index, node) in tree.nodes.iter_mut().enumerate().take(count + 1).skip(1) {
         if descending {
             node.left = index - 1;
             node.size = index;
