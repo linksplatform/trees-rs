@@ -1,0 +1,26 @@
+
+running 2 tests
+deleting_from_a_complete_tree_preserves_balance --- FAILED
+interleaved_attachments_keep_every_subtree_balanced --- FAILED
+
+failures:
+
+---- deleting_from_a_complete_tree_preserves_balance stdout ----
+
+thread 'deleting_from_a_complete_tree_preserves_balance' (14282) panicked at tests/tree_balance_tests.rs:22:9:
+node 17 violates Chen's invariant
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- interleaved_attachments_keep_every_subtree_balanced stdout ----
+
+thread 'interleaved_attachments_keep_every_subtree_balanced' (14283) panicked at tests/tree_balance_tests.rs:22:9:
+node 3 violates Chen's invariant
+
+
+failures:
+    deleting_from_a_complete_tree_preserves_balance
+    interleaved_attachments_keep_every_subtree_balanced
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--test tree_balance_tests`

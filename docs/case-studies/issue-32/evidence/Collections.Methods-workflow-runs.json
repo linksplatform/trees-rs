@@ -1,0 +1,965 @@
+[
+  {
+    "id": 46307171218,
+    "name": "Workflows",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:33:25Z",
+    "head_sha": "19164d8ee86b276340cc86003d3c27ced5925d10",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46307171218"
+  },
+  {
+    "id": 46307171209,
+    "name": "Check README badges",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:33:25Z",
+    "head_sha": "19164d8ee86b276340cc86003d3c27ced5925d10",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46307171209"
+  },
+  {
+    "id": 46307171250,
+    "name": "Secrets",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:33:25Z",
+    "head_sha": "19164d8ee86b276340cc86003d3c27ced5925d10",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46307171250"
+  },
+  {
+    "id": 46307171202,
+    "name": "CodeQL",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:33:25Z",
+    "head_sha": "19164d8ee86b276340cc86003d3c27ced5925d10",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46307171202"
+  },
+  {
+    "id": 46307171236,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:33:25Z",
+    "head_sha": "19164d8ee86b276340cc86003d3c27ced5925d10",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46307171236"
+  },
+  {
+    "id": 46307171251,
+    "name": "Test cpp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:33:25Z",
+    "head_sha": "19164d8ee86b276340cc86003d3c27ced5925d10",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46307171251"
+  },
+  {
+    "id": 46307168246,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:33:23Z",
+    "head_sha": "19164d8ee86b276340cc86003d3c27ced5925d10",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46307168246"
+  },
+  {
+    "id": 46306469760,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:25:58Z",
+    "head_sha": "feaf05afd524e0e1439f142ca97e49e30cbc775d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46306469760"
+  },
+  {
+    "id": 46306469766,
+    "name": "Test cpp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:25:58Z",
+    "head_sha": "feaf05afd524e0e1439f142ca97e49e30cbc775d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46306469766"
+  },
+  {
+    "id": 46306469789,
+    "name": "Workflows",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:25:58Z",
+    "head_sha": "feaf05afd524e0e1439f142ca97e49e30cbc775d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46306469789"
+  },
+  {
+    "id": 46306469790,
+    "name": "Secrets",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:25:58Z",
+    "head_sha": "feaf05afd524e0e1439f142ca97e49e30cbc775d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46306469790"
+  },
+  {
+    "id": 46306469772,
+    "name": "Check README badges",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:25:58Z",
+    "head_sha": "feaf05afd524e0e1439f142ca97e49e30cbc775d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46306469772"
+  },
+  {
+    "id": 46306469816,
+    "name": "CodeQL",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:25:58Z",
+    "head_sha": "feaf05afd524e0e1439f142ca97e49e30cbc775d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46306469816"
+  },
+  {
+    "id": 46306467122,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:25:57Z",
+    "head_sha": "feaf05afd524e0e1439f142ca97e49e30cbc775d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46306467122"
+  },
+  {
+    "id": 46305339610,
+    "name": "Check README badges",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:14:07Z",
+    "head_sha": "37e9bc36939a16682963414b49c2659833737dc8",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46305339610"
+  },
+  {
+    "id": 46305339695,
+    "name": "Workflows",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:14:07Z",
+    "head_sha": "37e9bc36939a16682963414b49c2659833737dc8",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46305339695"
+  },
+  {
+    "id": 46305339612,
+    "name": "Secrets",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:14:07Z",
+    "head_sha": "37e9bc36939a16682963414b49c2659833737dc8",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46305339612"
+  },
+  {
+    "id": 46305339607,
+    "name": "CodeQL",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:14:07Z",
+    "head_sha": "37e9bc36939a16682963414b49c2659833737dc8",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46305339607"
+  },
+  {
+    "id": 46305339636,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:14:07Z",
+    "head_sha": "37e9bc36939a16682963414b49c2659833737dc8",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46305339636"
+  },
+  {
+    "id": 46305339687,
+    "name": "Test cpp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:14:07Z",
+    "head_sha": "37e9bc36939a16682963414b49c2659833737dc8",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46305339687"
+  },
+  {
+    "id": 46305338019,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:14:06Z",
+    "head_sha": "37e9bc36939a16682963414b49c2659833737dc8",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46305338019"
+  },
+  {
+    "id": 46286804903,
+    "name": "Check README badges",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T16:56:41Z",
+    "head_sha": "47bd4ee1d377cd4402755a17caba5ce62642dd84",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286804903"
+  },
+  {
+    "id": 46286804902,
+    "name": "Secrets",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T16:56:41Z",
+    "head_sha": "47bd4ee1d377cd4402755a17caba5ce62642dd84",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286804902"
+  },
+  {
+    "id": 46286804922,
+    "name": "Workflows",
+    "event": "pull_request",
+    "conclusion": "failure",
+    "created_at": "2026-11-29T16:56:41Z",
+    "head_sha": "47bd4ee1d377cd4402755a17caba5ce62642dd84",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286804922"
+  },
+  {
+    "id": 46286804982,
+    "name": "Test cpp",
+    "event": "pull_request",
+    "conclusion": "failure",
+    "created_at": "2026-11-29T16:56:41Z",
+    "head_sha": "47bd4ee1d377cd4402755a17caba5ce62642dd84",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286804982"
+  },
+  {
+    "id": 46286804946,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "failure",
+    "created_at": "2026-11-29T16:56:41Z",
+    "head_sha": "47bd4ee1d377cd4402755a17caba5ce62642dd84",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286804946"
+  },
+  {
+    "id": 46286804959,
+    "name": "CodeQL",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T16:56:41Z",
+    "head_sha": "47bd4ee1d377cd4402755a17caba5ce62642dd84",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286804959"
+  },
+  {
+    "id": 46286802720,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T16:56:39Z",
+    "head_sha": "47bd4ee1d377cd4402755a17caba5ce62642dd84",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286802720"
+  },
+  {
+    "id": 46286800162,
+    "name": "Benchmarks",
+    "event": "push",
+    "conclusion": "success",
+    "created_at": "2026-11-29T16:56:38Z",
+    "head_sha": "47bd4ee1d377cd4402755a17caba5ce62642dd84",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286800162"
+  },
+  {
+    "id": 46286777332,
+    "name": "Secrets",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T16:56:22Z",
+    "head_sha": "ebebbec482a69b6ab369db1c6cc2d602a267b122",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286777332"
+  },
+  {
+    "id": 46286777328,
+    "name": "Workflows",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T16:56:22Z",
+    "head_sha": "ebebbec482a69b6ab369db1c6cc2d602a267b122",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286777328"
+  },
+  {
+    "id": 46286777322,
+    "name": "Check README badges",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T16:56:22Z",
+    "head_sha": "ebebbec482a69b6ab369db1c6cc2d602a267b122",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286777322"
+  },
+  {
+    "id": 46286777327,
+    "name": "CodeQL",
+    "event": "pull_request",
+    "conclusion": "cancelled",
+    "created_at": "2026-11-29T16:56:22Z",
+    "head_sha": "ebebbec482a69b6ab369db1c6cc2d602a267b122",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286777327"
+  },
+  {
+    "id": 46286777467,
+    "name": "Test cpp",
+    "event": "pull_request",
+    "conclusion": "cancelled",
+    "created_at": "2026-11-29T16:56:22Z",
+    "head_sha": "ebebbec482a69b6ab369db1c6cc2d602a267b122",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286777467"
+  },
+  {
+    "id": 46286777326,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "cancelled",
+    "created_at": "2026-11-29T16:56:22Z",
+    "head_sha": "ebebbec482a69b6ab369db1c6cc2d602a267b122",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286777326"
+  },
+  {
+    "id": 46286775750,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T16:56:21Z",
+    "head_sha": "ebebbec482a69b6ab369db1c6cc2d602a267b122",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46286775750"
+  },
+  {
+    "id": 46258214095,
+    "name": "Check README badges",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:38:07Z",
+    "head_sha": "fc26de0011fbd3349a2478995bf81cdbb0a16416",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46258214095"
+  },
+  {
+    "id": 46258214059,
+    "name": "Secrets",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:38:07Z",
+    "head_sha": "fc26de0011fbd3349a2478995bf81cdbb0a16416",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46258214059"
+  },
+  {
+    "id": 46258214035,
+    "name": "Workflows",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:38:07Z",
+    "head_sha": "fc26de0011fbd3349a2478995bf81cdbb0a16416",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46258214035"
+  },
+  {
+    "id": 46258214053,
+    "name": "CodeQL",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:38:07Z",
+    "head_sha": "fc26de0011fbd3349a2478995bf81cdbb0a16416",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46258214053"
+  },
+  {
+    "id": 46258214079,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:38:07Z",
+    "head_sha": "fc26de0011fbd3349a2478995bf81cdbb0a16416",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46258214079"
+  },
+  {
+    "id": 46258214013,
+    "name": "Test cpp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:38:07Z",
+    "head_sha": "fc26de0011fbd3349a2478995bf81cdbb0a16416",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46258214013"
+  },
+  {
+    "id": 46258211417,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:38:05Z",
+    "head_sha": "fc26de0011fbd3349a2478995bf81cdbb0a16416",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46258211417"
+  },
+  {
+    "id": 46257323735,
+    "name": "Test cpp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:27:25Z",
+    "head_sha": "2555c3ebde12d289c78cd352d21b75a18b815532",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46257323735"
+  },
+  {
+    "id": 46257323718,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:27:25Z",
+    "head_sha": "2555c3ebde12d289c78cd352d21b75a18b815532",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46257323718"
+  },
+  {
+    "id": 46257323725,
+    "name": "Check README badges",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:27:25Z",
+    "head_sha": "2555c3ebde12d289c78cd352d21b75a18b815532",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46257323725"
+  },
+  {
+    "id": 46257323700,
+    "name": "Workflows",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:27:24Z",
+    "head_sha": "2555c3ebde12d289c78cd352d21b75a18b815532",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46257323700"
+  },
+  {
+    "id": 46257323661,
+    "name": "Secrets",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:27:24Z",
+    "head_sha": "2555c3ebde12d289c78cd352d21b75a18b815532",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46257323661"
+  },
+  {
+    "id": 46257323709,
+    "name": "CodeQL",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:27:24Z",
+    "head_sha": "2555c3ebde12d289c78cd352d21b75a18b815532",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46257323709"
+  },
+  {
+    "id": 46257321965,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:27:23Z",
+    "head_sha": "2555c3ebde12d289c78cd352d21b75a18b815532",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46257321965"
+  },
+  {
+    "id": 46256575236,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:18:23Z",
+    "head_sha": "caba0d1ec081d5604c03d20337266bfc0204d1f9",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46256575236"
+  },
+  {
+    "id": 46256575028,
+    "name": "Check README badges",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:18:23Z",
+    "head_sha": "caba0d1ec081d5604c03d20337266bfc0204d1f9",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46256575028"
+  },
+  {
+    "id": 46256575108,
+    "name": "Workflows",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:18:23Z",
+    "head_sha": "caba0d1ec081d5604c03d20337266bfc0204d1f9",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46256575108"
+  },
+  {
+    "id": 46256575176,
+    "name": "Secrets",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:18:23Z",
+    "head_sha": "caba0d1ec081d5604c03d20337266bfc0204d1f9",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46256575176"
+  },
+  {
+    "id": 46256575169,
+    "name": "CodeQL",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:18:23Z",
+    "head_sha": "caba0d1ec081d5604c03d20337266bfc0204d1f9",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46256575169"
+  },
+  {
+    "id": 46256575031,
+    "name": "Test cpp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:18:23Z",
+    "head_sha": "caba0d1ec081d5604c03d20337266bfc0204d1f9",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46256575031"
+  },
+  {
+    "id": 46256572961,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:18:22Z",
+    "head_sha": "caba0d1ec081d5604c03d20337266bfc0204d1f9",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46256572961"
+  },
+  {
+    "id": 46256072635,
+    "name": "CodeQL",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:12:17Z",
+    "head_sha": "1ad28a590d25cfd210e99af900b6de56a7258f85",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46256072635"
+  },
+  {
+    "id": 46256072682,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "failure",
+    "created_at": "2026-11-29T11:12:17Z",
+    "head_sha": "1ad28a590d25cfd210e99af900b6de56a7258f85",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46256072682"
+  },
+  {
+    "id": 46256072645,
+    "name": "Check README badges",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:12:17Z",
+    "head_sha": "1ad28a590d25cfd210e99af900b6de56a7258f85",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46256072645"
+  },
+  {
+    "id": 46256072663,
+    "name": "Workflows",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:12:17Z",
+    "head_sha": "1ad28a590d25cfd210e99af900b6de56a7258f85",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46256072663"
+  },
+  {
+    "id": 46256072688,
+    "name": "Secrets",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:12:17Z",
+    "head_sha": "1ad28a590d25cfd210e99af900b6de56a7258f85",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46256072688"
+  },
+  {
+    "id": 46256072660,
+    "name": "Test cpp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:12:17Z",
+    "head_sha": "1ad28a590d25cfd210e99af900b6de56a7258f85",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46256072660"
+  },
+  {
+    "id": 46256071021,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:12:16Z",
+    "head_sha": "1ad28a590d25cfd210e99af900b6de56a7258f85",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46256071021"
+  },
+  {
+    "id": 46255602161,
+    "name": "CodeQL",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:06:43Z",
+    "head_sha": "bb17f454da0cb1bb03281a5e2ea5eda27378b80d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46255602161"
+  },
+  {
+    "id": 46255602053,
+    "name": "Test cpp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:06:43Z",
+    "head_sha": "bb17f454da0cb1bb03281a5e2ea5eda27378b80d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46255602053"
+  },
+  {
+    "id": 46255602108,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "failure",
+    "created_at": "2026-11-29T11:06:43Z",
+    "head_sha": "bb17f454da0cb1bb03281a5e2ea5eda27378b80d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46255602108"
+  },
+  {
+    "id": 46255602077,
+    "name": "Check README badges",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:06:43Z",
+    "head_sha": "bb17f454da0cb1bb03281a5e2ea5eda27378b80d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46255602077"
+  },
+  {
+    "id": 46255602136,
+    "name": "Workflows",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:06:43Z",
+    "head_sha": "bb17f454da0cb1bb03281a5e2ea5eda27378b80d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46255602136"
+  },
+  {
+    "id": 46255602121,
+    "name": "Secrets",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:06:43Z",
+    "head_sha": "bb17f454da0cb1bb03281a5e2ea5eda27378b80d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46255602121"
+  },
+  {
+    "id": 46255599971,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:06:41Z",
+    "head_sha": "bb17f454da0cb1bb03281a5e2ea5eda27378b80d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46255599971"
+  },
+  {
+    "id": 46255209418,
+    "name": "Workflows",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:02:04Z",
+    "head_sha": "b13c2781396d6dec299e2dcec02e15070dce167d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46255209418"
+  },
+  {
+    "id": 46255209282,
+    "name": "Check README badges",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:02:03Z",
+    "head_sha": "b13c2781396d6dec299e2dcec02e15070dce167d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46255209282"
+  },
+  {
+    "id": 46255209290,
+    "name": "Secrets",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:02:03Z",
+    "head_sha": "b13c2781396d6dec299e2dcec02e15070dce167d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46255209290"
+  },
+  {
+    "id": 46255209267,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "failure",
+    "created_at": "2026-11-29T11:02:03Z",
+    "head_sha": "b13c2781396d6dec299e2dcec02e15070dce167d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46255209267"
+  },
+  {
+    "id": 46255209246,
+    "name": "CodeQL",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:02:03Z",
+    "head_sha": "b13c2781396d6dec299e2dcec02e15070dce167d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46255209246"
+  },
+  {
+    "id": 46255209252,
+    "name": "Test cpp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:02:03Z",
+    "head_sha": "b13c2781396d6dec299e2dcec02e15070dce167d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46255209252"
+  },
+  {
+    "id": 46255206975,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:02:02Z",
+    "head_sha": "b13c2781396d6dec299e2dcec02e15070dce167d",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46255206975"
+  },
+  {
+    "id": 46254770245,
+    "name": "Secrets",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:56:46Z",
+    "head_sha": "ad3539cbd2054d53805ca76b937903d566c5ee34",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46254770245"
+  },
+  {
+    "id": 46254770235,
+    "name": "Check README badges",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:56:46Z",
+    "head_sha": "ad3539cbd2054d53805ca76b937903d566c5ee34",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46254770235"
+  },
+  {
+    "id": 46254770262,
+    "name": "CodeQL",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:56:46Z",
+    "head_sha": "ad3539cbd2054d53805ca76b937903d566c5ee34",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46254770262"
+  },
+  {
+    "id": 46254770282,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "failure",
+    "created_at": "2026-11-29T10:56:46Z",
+    "head_sha": "ad3539cbd2054d53805ca76b937903d566c5ee34",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46254770282"
+  },
+  {
+    "id": 46254770251,
+    "name": "Test cpp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:56:46Z",
+    "head_sha": "ad3539cbd2054d53805ca76b937903d566c5ee34",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46254770251"
+  },
+  {
+    "id": 46254770257,
+    "name": "Workflows",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:56:46Z",
+    "head_sha": "ad3539cbd2054d53805ca76b937903d566c5ee34",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46254770257"
+  },
+  {
+    "id": 46254768561,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:56:44Z",
+    "head_sha": "ad3539cbd2054d53805ca76b937903d566c5ee34",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46254768561"
+  },
+  {
+    "id": 46254543912,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "failure",
+    "created_at": "2026-11-29T10:53:51Z",
+    "head_sha": "fcd4619f01934e55a137540402b82cead13912e9",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46254543912"
+  },
+  {
+    "id": 46254543965,
+    "name": "CodeQL",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:53:51Z",
+    "head_sha": "fcd4619f01934e55a137540402b82cead13912e9",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46254543965"
+  },
+  {
+    "id": 46254543859,
+    "name": "Test cpp",
+    "event": "pull_request",
+    "conclusion": "failure",
+    "created_at": "2026-11-29T10:53:51Z",
+    "head_sha": "fcd4619f01934e55a137540402b82cead13912e9",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46254543859"
+  },
+  {
+    "id": 46254543901,
+    "name": "Check README badges",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:53:51Z",
+    "head_sha": "fcd4619f01934e55a137540402b82cead13912e9",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46254543901"
+  },
+  {
+    "id": 46254543860,
+    "name": "Secrets",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:53:51Z",
+    "head_sha": "fcd4619f01934e55a137540402b82cead13912e9",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46254543860"
+  },
+  {
+    "id": 46254543855,
+    "name": "Workflows",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:53:51Z",
+    "head_sha": "fcd4619f01934e55a137540402b82cead13912e9",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46254543855"
+  },
+  {
+    "id": 46254541381,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:53:49Z",
+    "head_sha": "fcd4619f01934e55a137540402b82cead13912e9",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46254541381"
+  },
+  {
+    "id": 46253791856,
+    "name": "CodeQL",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:44:28Z",
+    "head_sha": "edd68144c6c2c6fca3bd852bd89b05d2237e32ce",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46253791856"
+  },
+  {
+    "id": 46253791875,
+    "name": "Workflows",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:44:28Z",
+    "head_sha": "edd68144c6c2c6fca3bd852bd89b05d2237e32ce",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46253791875"
+  },
+  {
+    "id": 46253791917,
+    "name": "Secrets",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:44:28Z",
+    "head_sha": "edd68144c6c2c6fca3bd852bd89b05d2237e32ce",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46253791917"
+  },
+  {
+    "id": 46253791932,
+    "name": "Check README badges",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:44:28Z",
+    "head_sha": "edd68144c6c2c6fca3bd852bd89b05d2237e32ce",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46253791932"
+  },
+  {
+    "id": 46253791798,
+    "name": "Test cpp",
+    "event": "pull_request",
+    "conclusion": "failure",
+    "created_at": "2026-11-29T10:44:28Z",
+    "head_sha": "edd68144c6c2c6fca3bd852bd89b05d2237e32ce",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46253791798"
+  },
+  {
+    "id": 46253791831,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "failure",
+    "created_at": "2026-11-29T10:44:28Z",
+    "head_sha": "edd68144c6c2c6fca3bd852bd89b05d2237e32ce",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46253791831"
+  },
+  {
+    "id": 46253789428,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T10:44:26Z",
+    "head_sha": "edd68144c6c2c6fca3bd852bd89b05d2237e32ce",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46253789428"
+  },
+  {
+    "id": 46249599023,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T09:53:25Z",
+    "head_sha": "f630e3d79c3d8d2748a9c15ff7fd705a8bcbc447",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46249599023"
+  },
+  {
+    "id": 46249597621,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T09:53:24Z",
+    "head_sha": "f630e3d79c3d8d2748a9c15ff7fd705a8bcbc447",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46249597621"
+  },
+  {
+    "id": 46248362233,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T09:37:56Z",
+    "head_sha": "3bfeb22457241212587b5f3302eccf999e7e1c25",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46248362233"
+  },
+  {
+    "id": 46248359523,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T09:37:53Z",
+    "head_sha": "3bfeb22457241212587b5f3302eccf999e7e1c25",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46248359523"
+  },
+  {
+    "id": 46242862816,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T08:29:43Z",
+    "head_sha": "c334df5f715c923bd8323a4d073a8ccb27e08066",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46242862816"
+  },
+  {
+    "id": 46242860986,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T08:29:42Z",
+    "head_sha": "c334df5f715c923bd8323a4d073a8ccb27e08066",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46242860986"
+  },
+  {
+    "id": 46241035586,
+    "name": "auto-merge",
+    "event": "pull_request_target",
+    "conclusion": "success",
+    "created_at": "2026-11-29T08:06:36Z",
+    "head_sha": "67713caf196ce0832c488c07e5c7da7a8778bc16",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46241035586"
+  },
+  {
+    "id": 46241035541,
+    "name": "csharp",
+    "event": "pull_request",
+    "conclusion": "success",
+    "created_at": "2026-11-29T08:06:36Z",
+    "head_sha": "67713caf196ce0832c488c07e5c7da7a8778bc16",
+    "html_url": "https://github.com/linksplatform/Collections.Methods/actions/runs/46241035541"
+  }
+]

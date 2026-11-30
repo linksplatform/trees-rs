@@ -1,0 +1,185 @@
+info: cargo-llvm-cov currently setting cfg(coverage); you can opt-out it by passing --no-cfg-coverage
+   Compiling autocfg v1.5.0
+   Compiling num-traits v0.2.19
+   Compiling platform-num v0.8.0
+   Compiling platform-trees v0.2.0 (/tmp/gh-issue-solver-1796014965949)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 7.91s
+     Running unittests src/lib.rs (target/llvm-cov-target/debug/deps/platform_trees-70539554bc301c98)
+
+running 1 test
+test trees::iterative_size_balanced_tree::tests::scratch_stack_spills_and_reuses_its_capacity ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/funty_compatibility.rs (target/llvm-cov-target/debug/deps/funty_compatibility-90dcdaddd60a2f37)
+
+running 7 tests
+test tests::test_from_byte_one_all_types ... ok
+test tests::test_from_byte_arithmetic_patterns ... ok
+test tests::test_from_byte_two_all_types ... ok
+test tests::test_from_byte_zero_all_types ... ok
+test tests::test_generic_from_byte_usage ... ok
+test tests::test_from_byte_comparison_patterns ... ok
+test tests::test_link_reference_accepted_by_traits ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/iterative_tree_tests.rs (target/llvm-cov-target/debug/deps/iterative_tree_tests-2ebbc7fe404a8909)
+
+running 35 tests
+test iterative_size_balanced_tree_tests::test_attach_and_detach_sequence ... ok
+test iterative_size_balanced_tree_tests::test_attach_descend_right_without_rotation ... ok
+test iterative_size_balanced_tree_tests::test_alternating_insert ... ok
+test iterative_size_balanced_tree_tests::test_attach_descend_left_without_rotation ... ok
+test iterative_size_balanced_tree_tests::test_attach_left_right_rotation_edge_case ... ok
+test iterative_size_balanced_tree_tests::test_attach_multiple_nodes ... ok
+test iterative_size_balanced_tree_tests::test_attach_single_node_to_right ... ok
+test iterative_size_balanced_tree_tests::test_attach_special_case_left_right_empty ... ok
+test iterative_size_balanced_tree_tests::test_attach_right_special_case_empty ... ok
+test iterative_size_balanced_tree_tests::test_attach_single_node_to_left ... ok
+test iterative_size_balanced_tree_tests::test_attach_right_left_rotation_edge_case ... ok
+test iterative_size_balanced_tree_tests::test_contains_deep_tree ... ok
+test iterative_size_balanced_tree_tests::test_detach_all_nodes ... ok
+test iterative_size_balanced_tree_tests::test_attach_to_empty_tree ... ok
+test iterative_size_balanced_tree_tests::test_detach_from_single_node_tree ... ok
+test iterative_size_balanced_tree_tests::test_detach_from_large_tree ... ok
+test iterative_size_balanced_tree_tests::test_detach_leaf_node ... ok
+test iterative_size_balanced_tree_tests::test_detach_node_with_left_child_only ... ok
+test iterative_size_balanced_tree_tests::test_detach_node_with_one_child ... ok
+test iterative_size_balanced_tree_tests::test_detach_node_with_right_child_only ... ok
+test iterative_size_balanced_tree_tests::test_detach_reinsert_cycle ... ok
+test iterative_size_balanced_tree_tests::test_detach_root ... ok
+test iterative_size_balanced_tree_tests::test_detach_node_with_two_children ... ok
+test iterative_size_balanced_tree_tests::test_detach_replacement_from_right_subtree ... ok
+test iterative_size_balanced_tree_tests::test_fix_size_leaf_node ... ok
+test iterative_size_balanced_tree_tests::test_detach_with_double_rotation_left ... ok
+test iterative_size_balanced_tree_tests::test_detach_with_double_rotation_right ... ok
+test iterative_size_balanced_tree_tests::test_get_left_size_no_left_child ... ok
+test iterative_size_balanced_tree_tests::test_detach_with_left_only_child ... ok
+test iterative_size_balanced_tree_tests::test_get_leftest_single_node ... ok
+test iterative_size_balanced_tree_tests::test_get_rightest_single_node ... ok
+test iterative_size_balanced_tree_tests::test_large_reverse_insert ... ok
+test iterative_size_balanced_tree_tests::test_tree_balancing ... ok
+test iterative_size_balanced_tree_tests::test_large_sequential_insert ... ok
+test iterative_size_balanced_tree_tests::test_get_right_size_no_right_child ... ok
+
+test result: ok. 35 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/list_tests.rs (target/llvm-cov-target/debug/deps/list_tests-98ce66904b673cf0)
+
+running 42 tests
+test absolute_circular_linked_list_tests::test_attach_after_last ... ok
+test absolute_circular_linked_list_tests::test_attach_as_first_non_empty_list ... ok
+test absolute_circular_linked_list_tests::test_attach_as_first_empty_list ... ok
+test absolute_circular_linked_list_tests::test_attach_as_last_empty_list ... ok
+test absolute_circular_linked_list_tests::test_attach_before ... ok
+test absolute_circular_linked_list_tests::test_attach_after ... ok
+test absolute_circular_linked_list_tests::test_attach_as_last_non_empty_list ... ok
+test absolute_circular_linked_list_tests::test_detach_last_element ... ok
+test absolute_circular_linked_list_tests::test_attach_before_first ... ok
+test absolute_circular_linked_list_tests::test_circular_structure ... ok
+test absolute_circular_linked_list_tests::test_detach_first_element ... ok
+test absolute_circular_linked_list_tests::test_detach_middle_element ... ok
+test absolute_circular_linked_list_tests::test_detach_single_element ... ok
+test absolute_linked_list_tests::test_dec_size ... ok
+test absolute_linked_list_tests::test_get_set_first ... ok
+test absolute_linked_list_tests::test_get_set_last ... ok
+test absolute_linked_list_tests::test_get_set_size ... ok
+test absolute_linked_list_tests::test_inc_size ... ok
+test link_reference_tests::test_from_byte_one ... ok
+test link_reference_tests::test_from_byte_zero ... ok
+test link_reference_tests::test_from_byte_various_values ... ok
+test linked_list_tests::test_get_set_next ... ok
+test linked_list_tests::test_get_set_previous ... ok
+test relative_circular_linked_list_tests::test_attach_after ... ok
+test relative_circular_linked_list_tests::test_attach_after_last ... ok
+test relative_circular_linked_list_tests::test_attach_as_first_empty_list ... ok
+test relative_circular_linked_list_tests::test_attach_as_first_non_empty_list ... ok
+test relative_circular_linked_list_tests::test_attach_as_last_non_empty_list ... ok
+test relative_circular_linked_list_tests::test_attach_as_last_empty_list ... ok
+test relative_circular_linked_list_tests::test_attach_before ... ok
+test relative_circular_linked_list_tests::test_attach_before_first ... ok
+test relative_circular_linked_list_tests::test_detach_middle_element ... ok
+test relative_circular_linked_list_tests::test_detach_last_element ... ok
+test relative_circular_linked_list_tests::test_multiple_lists ... ok
+test relative_circular_linked_list_tests::test_detach_first_element ... ok
+test relative_linked_list_tests::test_dec_size ... ok
+test relative_circular_linked_list_tests::test_detach_single_element ... ok
+test relative_linked_list_tests::test_get_set_first ... ok
+test relative_linked_list_tests::test_get_set_last ... ok
+test relative_linked_list_tests::test_inc_size ... ok
+test relative_linked_list_tests::test_get_set_size ... ok
+test relative_linked_list_tests::test_multiple_heads ... ok
+
+test result: ok. 42 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/tree_balance_tests.rs (target/llvm-cov-target/debug/deps/tree_balance_tests-a10cda0e521eef95)
+
+running 14 tests
+test equivalent_keys_and_empty_neighbor_subtrees_are_handled_without_writes ... ok
+test deleting_from_a_complete_tree_preserves_balance ... ok
+test height_bound_supports_all_primitive_widths ... ok
+test complete_level_order_needs_no_rotations ... ok
+test iterative_core_entry_points_support_empty_roots ... ok
+test fills_the_entire_u8_index_range ... ok
+test mutation_variants_rotate_in_the_same_order_and_skip_unnecessary_rotations ... ok
+test complete_rebuild_preserves_order_size_and_node_identity ... ok
+test unsuccessful_edits_leave_even_legacy_storage_untouched ... ok
+test legacy_mutations_rebuild_before_following_a_deep_path ... ok
+test adversarial_insertions_and_deletions_keep_the_same_shape ... ok
+test interleaved_attachments_keep_every_subtree_balanced ... ok
+test removing_every_node_except_the_original_left_spine_stays_balanced ... ok
+test all_eight_key_insertion_orders_and_removals_preserve_the_invariant ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.20s
+
+     Running tests/tree_tests.rs (target/llvm-cov-target/debug/deps/tree_tests-64539172f0b1fe88)
+
+running 32 tests
+test size_balanced_tree_tests::test_contains_empty_tree ... ok
+test size_balanced_tree_tests::test_contains_not_found ... ok
+test size_balanced_tree_tests::test_clear_node ... ok
+test size_balanced_tree_tests::test_dec_size ... ok
+test size_balanced_tree_tests::test_first_is_to_the_left_of_second ... ok
+test size_balanced_tree_tests::test_contains_found ... ok
+test size_balanced_tree_tests::test_first_is_to_the_right_of_second ... ok
+test size_balanced_tree_tests::test_fix_size ... ok
+test size_balanced_tree_tests::test_get_left_or_default_with_node ... ok
+test size_balanced_tree_tests::test_get_left_or_default_with_zero ... ok
+test size_balanced_tree_tests::test_get_left_reference ... ok
+test size_balanced_tree_tests::test_get_left_size ... ok
+test size_balanced_tree_tests::test_get_leftest ... ok
+test size_balanced_tree_tests::test_get_mut_left_reference ... ok
+test size_balanced_tree_tests::test_get_mut_right_reference ... ok
+test size_balanced_tree_tests::test_get_next ... ok
+test size_balanced_tree_tests::test_get_previous ... ok
+test size_balanced_tree_tests::test_get_right_or_default_with_node ... ok
+test size_balanced_tree_tests::test_get_right_or_default_with_zero ... ok
+test size_balanced_tree_tests::test_get_right_reference ... ok
+test size_balanced_tree_tests::test_get_right_size ... ok
+test size_balanced_tree_tests::test_get_rightest ... ok
+test size_balanced_tree_tests::test_get_set_left ... ok
+test size_balanced_tree_tests::test_get_set_size ... ok
+test size_balanced_tree_tests::test_get_set_right ... ok
+test size_balanced_tree_tests::test_get_size_or_zero_with_node ... ok
+test size_balanced_tree_tests::test_get_size_or_zero_with_zero ... ok
+test size_balanced_tree_tests::test_left_rotate_core ... ok
+test size_balanced_tree_tests::test_left_rotate ... ok
+test size_balanced_tree_tests::test_inc_size ... ok
+test size_balanced_tree_tests::test_right_rotate_core ... ok
+test size_balanced_tree_tests::test_right_rotate ... ok
+
+test result: ok. 32 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+Filename                                   Regions    Missed Regions     Cover   Functions  Missed Functions  Executed       Lines      Missed Lines     Cover    Branches   Missed Branches     Cover
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+lists/absolute_circular_linked_list.rs         137                 0   100.00%           5                 0   100.00%          61                 0   100.00%           0                 0         -
+lists/absolute_linked_list.rs                   12                 0   100.00%           2                 0   100.00%           6                 0   100.00%           0                 0         -
+lists/relative_circular_linked_list.rs         158                 0   100.00%           5                 0   100.00%          61                 0   100.00%           0                 0         -
+lists/relative_doubly_linked_list.rs            16                 0   100.00%           2                 0   100.00%           6                 0   100.00%           0                 0         -
+trees/balance.rs                               246                 0   100.00%          15                 0   100.00%         171                 0   100.00%           0                 0         -
+trees/iterative_size_balanced_tree.rs          314                 0   100.00%          12                 0   100.00%         179                 0   100.00%           0                 0         -
+trees/recursive_edit.rs                        208                 0   100.00%           5                 0   100.00%          95                 0   100.00%           0                 0         -
+trees/recursive_size_balanced_tree.rs          209                 0   100.00%          21                 0   100.00%         121                 0   100.00%           0                 0         -
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+TOTAL                                         1300                 0   100.00%          67                 0   100.00%         700                 0   100.00%           0                 0         -
