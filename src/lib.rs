@@ -18,7 +18,7 @@
 //! | [`RelativeLinkedList`] | List with head-relative `first`/`last`/`size` |
 //! | [`AbsoluteCircularLinkedList`] | Circular list with absolute positioning |
 //! | [`RelativeCircularLinkedList`] | Circular list with head-relative positioning |
-//! | [`RecursiveSizeBalancedTree`] | Size-balanced BST with rotations and queries |
+//! | [`RecursiveSizeBalancedTree`] | Size-balanced BST with recursive mutations, rotations and queries |
 //! | [`IterativeSizeBalancedTree`] | Iterative `attach`/`detach` over the recursive base |
 //!
 //! ## Quick start
@@ -78,4 +78,4 @@ pub use lists::{
 };
 pub use platform_num::LinkReference;
 
-pub use trees::{IterativeSizeBalancedTree, RecursiveSizeBalancedTree};
+pub use trees::{IterativeSizeBalancedTree, RecursiveSizeBalancedTree, maximum_balanced_height};
