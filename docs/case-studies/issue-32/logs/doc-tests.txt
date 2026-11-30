@@ -1,0 +1,17 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s
+   Doc-tests platform_trees
+
+running 2 tests
+test src/lib.rs - (line 26) ... ok
+test src/lists/linked_list.rs - lists::linked_list::LinkedList (line 12) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 2 tests
+test src/trees/recursive_size_balanced_tree.rs - trees::recursive_size_balanced_tree::RecursiveSizeBalancedTree::left_rotate_core (line 177) - compile fail ... ok
+test src/trees/recursive_size_balanced_tree.rs - trees::recursive_size_balanced_tree::RecursiveSizeBalancedTree::right_rotate_core (line 211) - compile fail ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+all doctests ran in 0.51s; merged doctests compilation took 0.42s

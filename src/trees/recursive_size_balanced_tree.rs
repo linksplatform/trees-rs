@@ -1,10 +1,11 @@
+use super::{balance, recursive_edit};
 use platform_num::LinkReference;
 
 /// Base trait for a size-balanced binary search tree (SBT).
 ///
 /// Provides node accessors, tree rotations (`left_rotate`, `right_rotate`),
 /// navigation (`get_leftest`, `get_rightest`, `get_next`, `get_previous`),
-/// and queries (`contains`).
+/// recursive insertion and removal, and queries (`contains`).
 ///
 /// Implementors supply the storage-level operations (the first 12 methods);
 /// all other methods have default implementations built on those primitives.
@@ -53,6 +54,43 @@ pub trait RecursiveSizeBalancedTree<T: LinkReference> {
 
     /// Returns `true` if `first` should be placed to the right of `second`.
     unsafe fn first_is_to_the_right_of_second(&self, first: T, second: T) -> bool;
+
+    /// Inserts a detached node with clear child links using Chen's recursive maintenance.
+    ///
+    /// An existing node or equivalent key leaves the tree unchanged. The new
+    /// subtree size must fit in `T`. An overlong path in a legacy tree triggers
+    /// a complete rebuild before the insertion, bounding the recursive descent.
+    ///
+    /// The root pointer must be readable and writable throughout the call.
+    unsafe fn attach_recursive(&mut self, root: *mut T, node: T) {
+        unsafe {
+            balance::edit(self, root, node, true, recursive_edit::attach);
+        }
+    }
+
+    /// Removes and clears a node using Chen's recursive maintenance.
+    ///
+    /// An absent node or a different node with an equivalent key leaves the tree
+    /// unchanged. A successful removal that finds an overlong path in a legacy
+    /// tree rebuilds the tree before retrying.
+    ///
+    /// The root pointer must be readable and writable throughout the call.
+    unsafe fn detach_recursive(&mut self, root: *mut T, node: T) {
+        unsafe {
+            balance::edit(self, root, node, false, recursive_edit::detach);
+        }
+    }
+
+    /// Rebuilds the subtree into a complete size-balanced tree in linear time
+    /// and constant extra memory using Day–Stout–Warren rotations.
+    ///
+    /// Use for trees persisted by an older implementation, including trees
+    /// that violate Chen's invariant below the height bound. The input must
+    /// be an acyclic search tree with accurate stored subtree sizes.
+    /// The root pointer must be readable and writable throughout the call.
+    unsafe fn rebuild_complete(&mut self, root: *mut T) {
+        unsafe { *root = balance::rebuild(self, *root) };
+    }
 
     /// Returns the left child of `node`, or `T::from_byte(0)` if `node` is zero.
     unsafe fn get_left_or_default(&self, node: T) -> T {
@@ -190,36 +228,42 @@ pub trait RecursiveSizeBalancedTree<T: LinkReference> {
         }
     }
 
-    /// Returns the rightmost (maximum) node in the subtree rooted at `current`.
+    /// Returns the rightmost (maximum) node in the subtree, or zero for an empty subtree.
     unsafe fn get_rightest(&self, mut current: T) -> T {
         unsafe {
-            let mut current_right = self.get_right(current);
-            while current_right != T::from_byte(0) {
-                current = current_right;
-                current_right = self.get_right(current);
+            let zero = T::from_byte(0);
+            while current != zero {
+                let child = self.get_right(current);
+                if child == zero {
+                    break;
+                }
+                current = child;
             }
             current
         }
     }
 
-    /// Returns the leftmost (minimum) node in the subtree rooted at `current`.
+    /// Returns the leftmost (minimum) node in the subtree, or zero for an empty subtree.
     unsafe fn get_leftest(&self, mut current: T) -> T {
         unsafe {
-            let mut current_left = self.get_left(current);
-            while current_left != T::from_byte(0) {
-                current = current_left;
-                current_left = self.get_left(current);
+            let zero = T::from_byte(0);
+            while current != zero {
+                let child = self.get_left(current);
+                if child == zero {
+                    break;
+                }
+                current = child;
             }
             current
         }
     }
 
-    /// Returns the in-order successor of `node`.
+    /// Returns the smallest node in the right subtree, or zero if it is empty.
     unsafe fn get_next(&self, node: T) -> T {
         unsafe { self.get_leftest(self.get_right(node)) }
     }
 
-    /// Returns the in-order predecessor of `node`.
+    /// Returns the largest node in the left subtree, or zero if it is empty.
     unsafe fn get_previous(&self, node: T) -> T {
         unsafe { self.get_rightest(self.get_left(node)) }
     }

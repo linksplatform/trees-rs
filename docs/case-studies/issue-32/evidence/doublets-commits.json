@@ -1,0 +1,68 @@
+[
+  {
+    "sha": "caf9e39e8b1a791c4a78a5237d95b874645de617",
+    "url": "https://github.com/linksplatform/Data.Doublets/commit/caf9e39e8b1a791c4a78a5237d95b874645de617",
+    "message": "Initial commit with task details\n\nAdding .gitkeep for PR creation (default mode).\nThis file will be removed when the task is complete.\n\nIssue: https://github.com/linksplatform/Data.Doublets/issues/577",
+    "timestamp": "2026-11-29T06:44:26Z"
+  },
+  {
+    "sha": "8291d45eda50c5b0e371bc7b2e7b4fd9812016bc",
+    "url": "https://github.com/linksplatform/Data.Doublets/commit/8291d45eda50c5b0e371bc7b2e7b4fd9812016bc",
+    "message": "Repair xUnit restore and workflow image audit",
+    "timestamp": "2026-11-29T06:55:39Z"
+  },
+  {
+    "sha": "e9e8c340117b1685959833f7a5625564993ff7f8",
+    "url": "https://github.com/linksplatform/Data.Doublets/commit/e9e8c340117b1685959833f7a5625564993ff7f8",
+    "message": "Keep United memory link indexes balanced by size",
+    "timestamp": "2026-11-29T06:57:05Z"
+  },
+  {
+    "sha": "df8051b10b56eb59264c2fe1d135447ac8e55e4c",
+    "url": "https://github.com/linksplatform/Data.Doublets/commit/df8051b10b56eb59264c2fe1d135447ac8e55e4c",
+    "message": "Benchmark United shared-endpoint updates on demand",
+    "timestamp": "2026-11-29T06:57:34Z"
+  },
+  {
+    "sha": "cbc4ab5d2844f35271816cbcbdc6ccb094aa8179",
+    "url": "https://github.com/linksplatform/Data.Doublets/commit/cbc4ab5d2844f35271816cbcbdc6ccb094aa8179",
+    "message": "Clarify value and reference updates in legacy tree repair",
+    "timestamp": "2026-11-29T07:04:01Z"
+  },
+  {
+    "sha": "667fa54ea2b3608baefd4b29c7ed9cc5fc5e7da2",
+    "url": "https://github.com/linksplatform/Data.Doublets/commit/667fa54ea2b3608baefd4b29c7ed9cc5fc5e7da2",
+    "message": "Port Chen's size balanced tree to United link indexes\n\nReplace the weight-balanced repair with a copy of the fixed\nRecursionlessSizeBalancedTreeMethods from linksplatform/Collections.Methods#116:\nMaintain runs on every attach and detach, and an index whose path is longer\nthan the AVL height bound (written by an older version) is rebuilt once.\nThe tests now check Chen's size balanced property and the AVL height bound\nfor all index tree types.",
+    "timestamp": "2026-11-29T08:09:07Z"
+  },
+  {
+    "sha": "3a0b2f1a1cd40b4b7ea006df84e6ffe247211dd7",
+    "url": "https://github.com/linksplatform/Data.Doublets/commit/3a0b2f1a1cd40b4b7ea006df84e6ffe247211dd7",
+    "message": "Add size balanced tree height experiments for #577\n\nA Python model of the 0.7.3 attach threshold, a C# and a C++ program that\nmeasure the trees of Collections.Methods before and after the fix, and the\nlegacy chain rebuild experiment, with results in a README.",
+    "timestamp": "2026-11-29T08:09:07Z"
+  },
+  {
+    "sha": "59c1d1f8152f5c3763ac3c1f7d72e4d65410be97",
+    "url": "https://github.com/linksplatform/Data.Doublets/commit/59c1d1f8152f5c3763ac3c1f7d72e4d65410be97",
+    "message": "Merge remote-tracking branch 'origin/main' into issue-577-6613f3df8ed9\n\n# Conflicts:\n#\tscripts/workflow-lint/Dockerfile",
+    "timestamp": "2026-11-29T08:09:22Z"
+  },
+  {
+    "sha": "3206bab258a275f6cbd273ab4eea9f63d6ae8db2",
+    "url": "https://github.com/linksplatform/Data.Doublets/commit/3206bab258a275f6cbd273ab4eea9f63d6ae8db2",
+    "message": "Address Codacy findings in the size balanced tree changes\n\nUse a while loop for the fold passes, brace the legacy experiment,\nwrap the experiments README at 80 columns and document the Python model.",
+    "timestamp": "2026-11-29T08:25:42Z"
+  },
+  {
+    "sha": "ff173901d826ab04805de49b036eeff5a5f92e2b",
+    "url": "https://github.com/linksplatform/Data.Doublets/commit/ff173901d826ab04805de49b036eeff5a5f92e2b",
+    "message": "Start the size balanced tree model docstring on its first line",
+    "timestamp": "2026-11-29T08:30:37Z"
+  },
+  {
+    "sha": "c6e109f4ed50bb0eb6712f6962be1cd6859aabac",
+    "url": "https://github.com/linksplatform/Data.Doublets/commit/c6e109f4ed50bb0eb6712f6962be1cd6859aabac",
+    "message": "Use a one-line module docstring in the size balanced tree model\n\nCodacy enables both pydocstyle D212 and D213, which no multi-line\ndocstring can satisfy; the details move to comments.",
+    "timestamp": "2026-11-29T08:41:54Z"
+  }
+]

@@ -1,0 +1,3 @@
+First violation (operation, inserted key, violating node) None
+Final height 13 for 4096 keys | violation None
+First violation deleting from a complete tree (removed key, violating node) None

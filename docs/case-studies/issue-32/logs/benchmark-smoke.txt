@@ -1,0 +1,34 @@
+| Nodes | Insertion order | Structure | Update ns/op | Relative | Search ns/op | Storage B | Update/search heap B |
+| ---: | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 32 | Ascending | Recursive SBT | 2179 | 1.000× | 134 | 824 | 0 |
+| 32 | Ascending | Iterative SBT | 2478 | 1.136× | 139 | 824 | 0 |
+| 32 | Ascending | Absolute circular list | 94 | 0.043× | — | 576 | 0 |
+| 32 | Ascending | Relative circular list | 139 | 0.063× | — | 1368 | 0 |
+| 32 | Descending | Recursive SBT | 2192 | 1.000× | 136 | 824 | 0 |
+| 32 | Descending | Iterative SBT | 2470 | 1.126× | 136 | 824 | 0 |
+| 32 | Descending | Absolute circular list | 94 | 0.042× | — | 576 | 0 |
+| 32 | Descending | Relative circular list | 137 | 0.062× | — | 1368 | 0 |
+| 32 | Shuffled | Recursive SBT | 2148 | 1.000× | 137 | 824 | 0 |
+| 32 | Shuffled | Iterative SBT | 2374 | 1.105× | 136 | 824 | 0 |
+| 32 | Shuffled | Absolute circular list | 95 | 0.044× | — | 576 | 0 |
+| 32 | Shuffled | Relative circular list | 137 | 0.064× | — | 1368 | 0 |
+| 32 | Hot/cold | Recursive SBT | 2096 | 1.000× | 134 | 824 | 0 |
+| 32 | Hot/cold | Iterative SBT | 2363 | 1.127× | 132 | 824 | 0 |
+| 32 | Hot/cold | Absolute circular list | 94 | 0.045× | — | 576 | 0 |
+| 32 | Hot/cold | Relative circular list | 137 | 0.065× | — | 1368 | 0 |
+| 64 | Ascending | Recursive SBT | 2660 | 1.000× | 165 | 1592 | 0 |
+| 64 | Ascending | Iterative SBT | 2997 | 1.126× | 163 | 1592 | 0 |
+| 64 | Ascending | Absolute circular list | 94 | 0.035× | — | 1088 | 0 |
+| 64 | Ascending | Relative circular list | 135 | 0.050× | — | 2648 | 0 |
+| 64 | Descending | Recursive SBT | 2682 | 1.000× | 163 | 1592 | 0 |
+| 64 | Descending | Iterative SBT | 2978 | 1.110× | 168 | 1592 | 0 |
+| 64 | Descending | Absolute circular list | 94 | 0.035× | — | 1088 | 0 |
+| 64 | Descending | Relative circular list | 136 | 0.050× | — | 2648 | 0 |
+| 64 | Shuffled | Recursive SBT | 2540 | 1.000× | 167 | 1592 | 0 |
+| 64 | Shuffled | Iterative SBT | 2773 | 1.091× | 167 | 1592 | 0 |
+| 64 | Shuffled | Absolute circular list | 92 | 0.036× | — | 1088 | 0 |
+| 64 | Shuffled | Relative circular list | 136 | 0.053× | — | 2648 | 0 |
+| 64 | Hot/cold | Recursive SBT | 2719 | 1.000× | 170 | 1592 | 0 |
+| 64 | Hot/cold | Iterative SBT | 2963 | 1.089× | 165 | 1592 | 0 |
+| 64 | Hot/cold | Absolute circular list | 92 | 0.034× | — | 1088 | 0 |
+| 64 | Hot/cold | Relative circular list | 138 | 0.051× | — | 2648 | 0 |

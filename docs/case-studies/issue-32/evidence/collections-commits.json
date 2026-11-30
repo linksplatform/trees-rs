@@ -1,0 +1,278 @@
+[
+  {
+    "sha": "c4ec80e9f904b161338c6138bbf267750a916218",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/c4ec80e9f904b161338c6138bbf267750a916218",
+    "message": "Keep C# size balanced trees within the AVL height bound\n\nRestore Chen's size balanced tree algorithm: Maintain after every attach\n(removing the skip-every-second-attach threshold) and after every detach.\nThe recursionless variant is the same algorithm with explicit stacks, so\nboth build trees of identical shape. Trees built by older versions are\nrebuilt once with Day-Stout-Warren when an operation passes more nodes\nthan any size balanced tree of that size can have.\n\nRefs #115, linksplatform/Data.Doublets#577",
+    "timestamp": "2026-11-29T08:01:35Z"
+  },
+  {
+    "sha": "61c18c60815932e466ca8a3a345f1c9aa9690a4f",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/61c18c60815932e466ca8a3a345f1c9aa9690a4f",
+    "message": "Keep C++ size balanced trees within the AVL height bound\n\nRun Maintain after every detach in SizeBalancedTreeMethods and replace\nthe RecursionlessSizeBalancedTreeMethods heuristic with Chen's algorithm\nusing explicit stacks, matching the C# implementation. Add balance tests\nthat check the height bound and the size balanced property.\n\nRefs #115, linksplatform/Data.Doublets#577",
+    "timestamp": "2026-11-29T08:01:35Z"
+  },
+  {
+    "sha": "67713caf196ce0832c488c07e5c7da7a8778bc16",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/67713caf196ce0832c488c07e5c7da7a8778bc16",
+    "message": "Release size balanced tree fix and test C# on pull requests\n\nRefs #115",
+    "timestamp": "2026-11-29T08:01:35Z"
+  },
+  {
+    "sha": "c334df5f715c923bd8323a4d073a8ccb27e08066",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/c334df5f715c923bd8323a4d073a8ccb27e08066",
+    "message": "Address Codacy findings in the size balanced tree fix\n\nBrace single-statement loops and conditions in TreeBalanceTests, fold the\nvine with a while loop, and return the new root from RebuildComplete\ninstead of taking it by reference.",
+    "timestamp": "2026-11-29T08:29:37Z"
+  },
+  {
+    "sha": "6743b4ba1b9782a882068d70d6ff36bf54e86a3e",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/6743b4ba1b9782a882068d70d6ff36bf54e86a3e",
+    "message": "Maintain C# recursionless attach paths by the direction of the attach\n\nThe recursionless size balanced tree remembers which way the attach went at\nevery node, so on the way back up it compares only the grandchild that grew\nuntil a rotation changes the children. This gives the same rotations as Chen's\nMaintain with half of the size comparisons. Rotations are virtual so tests can\ncount them, and the debug validation code compiles and checks the right sizes.",
+    "timestamp": "2026-11-29T09:37:43Z"
+  },
+  {
+    "sha": "3bfeb22457241212587b5f3302eccf999e7e1c25",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/3bfeb22457241212587b5f3302eccf999e7e1c25",
+    "message": "Maintain C++ recursionless attach paths by the direction of the attach\n\nMirrors the C# change: direction aware attach maintenance, Maintain steps on an\nexplicit stack, size checks that accept empty children, and debug validation\nthat compiles (ValidateSizes, FixSizes and ValidateSize are now available).",
+    "timestamp": "2026-11-29T09:37:43Z"
+  },
+  {
+    "sha": "f864a2336c6245da62df9b5b978630f8f6376e96",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/f864a2336c6245da62df9b5b978630f8f6376e96",
+    "message": "Remove unreachable empty-root guard from recursive Maintain\n\nEvery Maintain call in the recursive tree targets a node on the path of\nthe operation or a child that a rotation has just moved up, so the\nsubtree is never empty. The recursionless maintenance stack now starts\nwith 8 steps and grows on demand.",
+    "timestamp": "2026-11-29T09:42:46Z"
+  },
+  {
+    "sha": "1295c97597c8b6249267ecbc789f95517785d88e",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/1295c97597c8b6249267ecbc789f95517785d88e",
+    "message": "Undo path size changes when an AVL attach or detach fails\n\nA duplicate attach or a detach of a missing node threw after the sizes on\nthe search path were already changed, which left the tree invalid. Both\nthe C# and the C++ AVL trees now restore the sizes before throwing.",
+    "timestamp": "2026-11-29T09:53:15Z"
+  },
+  {
+    "sha": "f630e3d79c3d8d2748a9c15ff7fd705a8bcbc447",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/f630e3d79c3d8d2748a9c15ff7fd705a8bcbc447",
+    "message": "Test rotations, edge cases and lists to reach full C# coverage\n\n- Rotations happen exactly when the size balanced properties require them,\n  and the recursive and the recursionless trees rotate identically.\n- Every order of up to eight nodes keeps the properties.\n- Failed operations, size validation, printing, neighbours, rebuild and the\n  maximum balanced height are covered for every tree.\n- Doubly linked lists are checked against a reference model.",
+    "timestamp": "2026-11-29T09:53:15Z"
+  },
+  {
+    "sha": "5fbdb8d10a327a19e36f3d62ccd79049299fec4b",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/5fbdb8d10a327a19e36f3d62ccd79049299fec4b",
+    "message": "Test C++ rotations, edge cases and lists like the C# tests\n\nPort the rotation, edge case and doubly linked list tests to C++, instrument\nthe test trees to count rotations and size reads, and report the missing node\nin the detach error message as the C# trees do.",
+    "timestamp": "2026-11-29T10:00:52Z"
+  },
+  {
+    "sha": "d9b0f1d5656f283f7d912cb46866c5e549ded4f7",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/d9b0f1d5656f283f7d912cb46866c5e549ded4f7",
+    "message": "Benchmark attach and detach of all three trees in C# and C++\n\nThe C# benchmarks use BenchmarkDotNet, the C++ benchmarks use google\nbenchmark. Both attach and detach 1000 and 100000 nodes in ascending,\ndescending and random order.\n\nCMake now registers the tests with CTest, requires GTest and benchmark\nonly for the targets that use them, and fetches the Platform.Interfaces\nheaders (cpp_0.3.41) when conan does not provide them.",
+    "timestamp": "2026-11-29T10:14:21Z"
+  },
+  {
+    "sha": "d6c4dbf484ba35984ea9fbeeceb817bd72d8251d",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/d6c4dbf484ba35984ea9fbeeceb817bd72d8251d",
+    "message": "Fetch Platform.Interfaces, GTest and benchmark in CMake when no package provides them\n\nAdd options for sanitizers, gcov coverage and tree self-validation so CI\nbuilds every configuration from the same CMakeLists.txt.",
+    "timestamp": "2026-11-29T10:21:37Z"
+  },
+  {
+    "sha": "f92756ed312740a43b2d15eadcc99d791f516bfe",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/f92756ed312740a43b2d15eadcc99d791f516bfe",
+    "message": "Pack the C++ headers with the .NET SDK and check the package by compiling a consumer\n\nThe nuspec now depends on Platform.Interfaces.TemplateLibrary 0.3.41, whose\nPolymorph.h the headers include. The icon and MSBuild targets come from the\nlast published package (0.3.0).",
+    "timestamp": "2026-11-29T10:21:37Z"
+  },
+  {
+    "sha": "1ddebf62b51ea8e9e1103db1751b765e0c182aa1",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/1ddebf62b51ea8e9e1103db1751b765e0c182aa1",
+    "message": "Keep the exceptions in tree validation mode and build C# with it on request\n\nDetach in ENABLE_TREE_AUTO_DEBUG_AND_VALIDATION mode no longer checks for\na missing node itself, so it throws the same exception as without\nvalidation (C++ and C#). dotnet test -p:TreeValidation=true defines the\nsymbol for C#.\n\nThe library builds with -warnaserror (nullable fixes, Source Link 8.0.0)\nand the package carries the README, the icon and embedded symbols.",
+    "timestamp": "2026-11-29T10:43:32Z"
+  },
+  {
+    "sha": "3b9755e774b71e0f7b78a29b594c7c0cdc8d13b7",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/3b9755e774b71e0f7b78a29b594c7c0cdc8d13b7",
+    "message": "Run the C++ tests on every compiler with sanitizers, validation and coverage\n\ncpp/build-and-test.sh builds the tests and runs them through CTest.\ncpp-test.yml runs it on pull requests and main for GCC, Clang, AppleClang\nand MSVC, once with AddressSanitizer, UBSan and self-validating trees, and\nrequires 100% line coverage of the headers with gcovr. deploy-cpp.yml\npublishes only the tested package, with NuGet trusted publishing first and\nNUGET_TOKEN as a fallback, after a release preflight.",
+    "timestamp": "2026-11-29T10:43:32Z"
+  },
+  {
+    "sha": "4fa848ee756719b39fb254a0155a12e3edcf7f40",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/4fa848ee756719b39fb254a0155a12e3edcf7f40",
+    "message": "Require full C# coverage and self-validating trees before a C# release\n\ncsharp.yml now runs on pull requests and main without the shared\nlinksplatform/Workflows jobs: it tests and packs the library, requires\n100% line coverage (check-csharp-coverage.mjs), reruns the tests with\n-p:TreeValidation=true, builds the docfx site and PDF, and publishes to\nnuget.org with trusted publishing first and NUGET_TOKEN as a fallback.\npipelineStatus fails if any required job failed or was skipped.",
+    "timestamp": "2026-11-29T10:43:42Z"
+  },
+  {
+    "sha": "d4afb7abc204261d8a1fa3bedfb3e53db448f5ce",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/d4afb7abc204261d8a1fa3bedfb3e53db448f5ce",
+    "message": "Run the C# and C++ benchmarks on request\n\nBenchmarks are noisy on shared runners, so benchmarks.yml runs only from\nworkflow_dispatch and stores the results in the run summary and artifacts.\nThe test workflows keep the benchmarks compiling.",
+    "timestamp": "2026-11-29T10:43:42Z"
+  },
+  {
+    "sha": "edd68144c6c2c6fca3bd852bd89b05d2237e32ce",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/edd68144c6c2c6fca3bd852bd89b05d2237e32ce",
+    "message": "Lint, audit and scan the repository like linksplatform/Interfaces\n\nworkflows.yml runs actionlint, zizmor and the workflow policy tests;\nsecrets.yml scans for committed secrets; codeql.yml analyzes Actions, C++\nand C# and reviews dependency changes; readme-badges.yml checks that the\nbadges point at existing workflows. Dependabot also updates the actions,\nwith a cooldown, and AutoMerge.yml enables auto-merge with gh instead of\nthe removed @dependabot merge comments. The README documents the balance\nguarantees, tests, benchmarks and the trusted publishing setup.",
+    "timestamp": "2026-11-29T10:43:42Z"
+  },
+  {
+    "sha": "fcd4619f01934e55a137540402b82cead13912e9",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/fcd4619f01934e55a137540402b82cead13912e9",
+    "message": "Let the trees pay nothing for being inspected\n\nLeftRotate and RightRotate are non-virtual again, as on main. The test trees,\nwhich inherit from the library trees, now count rotations in the SetLeft and\nSetRight accessors they implement anyway: a rotation is the only change of\nlinks that makes a node the child of its former child. A cross-check run\n(experiments/detect_rotations_in_setters.py --cross-check) confirmed that the\nsetters detect exactly the rotations the overrides saw.\n\nA C# test fails if a rotation becomes virtual, and C++ static_asserts keep\nthe library trees free of virtual functions; the C++ test trees shadow the\nrotations through CRTP, which resolves them at compile time.",
+    "timestamp": "2026-11-29T10:53:44Z"
+  },
+  {
+    "sha": "21cc382e33378c5637b10fe74f2cbfe7ed7a029d",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/21cc382e33378c5637b10fe74f2cbfe7ed7a029d",
+    "message": "Make the shell scripts executable\n\nThe csharp test job and the C++ pack job failed with \"Permission denied\"\n(exit code 126) because six scripts were committed without the executable\nbit. A workflow policy test now requires it for every tracked shell script.\ninstall-local-conan-dependencies.sh gets a shebang and strict mode.",
+    "timestamp": "2026-11-29T10:56:39Z"
+  },
+  {
+    "sha": "ad3539cbd2054d53805ca76b937903d566c5ee34",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/ad3539cbd2054d53805ca76b937903d566c5ee34",
+    "message": "Exclude the CodeQL queries that report the C++ unity builds\n\ncpp/include-non-header flags the unity builds of the C++ tests and\nbenchmarks, the linksplatform layout. cpp/unused-static-variable misreads a\nbenchmark function template as a variable, because the buildless extraction\ndoes not have the fetched Google Benchmark headers.",
+    "timestamp": "2026-11-29T10:56:39Z"
+  },
+  {
+    "sha": "b13c2781396d6dec299e2dcec02e15070dce167d",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/b13c2781396d6dec299e2dcec02e15070dce167d",
+    "message": "Let the documentation jobs build the README and the comments of the trees\n\ndocfx builds README.md into the site, which holds only the README and the\nAPI pages, so the relative links to the workflows were invalid links and\nfailed the --warningsAsErrors build. They are absolute URLs now.\n\npdflatex stopped at the ≥ in a comment of SizeBalancedTreeMethods. The PDF\npreamble now maps the mathematical symbols, and a policy test requires a\nmapping for every character of the C# sources and only absolute links in\nthe README.",
+    "timestamp": "2026-11-29T11:01:57Z"
+  },
+  {
+    "sha": "bb17f454da0cb1bb03281a5e2ea5eda27378b80d",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/bb17f454da0cb1bb03281a5e2ea5eda27378b80d",
+    "message": "Resolve the C# sources from the repository root in the PDF preamble test\n\nThe csharp workflow runs the node tests from csharp/, where the pathspecs\nmatched no file, so the test failed on its own guard.",
+    "timestamp": "2026-11-29T11:06:36Z"
+  },
+  {
+    "sha": "1ad28a590d25cfd210e99af900b6de56a7258f85",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/1ad28a590d25cfd210e99af900b6de56a7258f85",
+    "message": "Validate the documentation pages that DocFX writes for this library\n\nThe validator came from linksplatform/Interfaces, whose root namespace has\ntypes. Here every type is in Platform.Collections.Methods.Lists or .Trees,\nso DocFX writes no page for the root namespace and the check failed. It now\nrequires the two namespace pages and the pages of both size balanced trees,\nand a test requires every listed page to name a namespace or public type of\nthe library.",
+    "timestamp": "2026-11-29T11:12:11Z"
+  },
+  {
+    "sha": "caba0d1ec081d5604c03d20337266bfc0204d1f9",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/caba0d1ec081d5604c03d20337266bfc0204d1f9",
+    "message": "Link the README to the API documentation PDF and the namespace pages\n\nThe documentation home page is the README, which had no link to the PDF\nthat DocFX writes, and its namespace link pointed to a page DocFX never\nwrites because the root namespace has no types. Like linksplatform/Interfaces,\nthe README now links the API documentation PDF, and it links the Lists and\nTrees namespace pages; a policy test keeps both links valid.",
+    "timestamp": "2026-11-29T11:18:16Z"
+  },
+  {
+    "sha": "2555c3ebde12d289c78cd352d21b75a18b815532",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/2555c3ebde12d289c78cd352d21b75a18b815532",
+    "message": "Resolve the Codacy findings of the pull request\n\n- The test trees expose Root by reference and their counters as properties\n  instead of public fields.\n- The list views derive circularity from their base methods instead of an\n  unused member in every list.\n- The experiment scripts have docstrings in the layout pydocstyle expects.\n- The README wraps its prose at 80 columns and lists the trees instead of a\n  table with long rows.",
+    "timestamp": "2026-11-29T11:27:18Z"
+  },
+  {
+    "sha": "fc26de0011fbd3349a2478995bf81cdbb0a16416",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/fc26de0011fbd3349a2478995bf81cdbb0a16416",
+    "message": "Resolve the remaining Codacy findings\n\n- The test trees keep their root in a readonly one-element array, so Root\n  still returns it by reference.\n- The list views read the lists through their getters, which cppcheck does\n  not mistake for returning an array address.\n- The experiment scripts use one-line docstrings, which satisfy both D212\n  and D213 that Codacy enables.\n- The README list markers are followed by one space (MD030).",
+    "timestamp": "2026-11-29T11:38:00Z"
+  },
+  {
+    "sha": "5e7db266b0859f016f0f505c7b1687f8ffed3e79",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/5e7db266b0859f016f0f505c7b1687f8ffed3e79",
+    "message": "Expose the tree internals to inheritors and let the AVL tree reuse its path buffer\n\nThe tree methods keep their helpers protected instead of private, so an\ninheritor can observe them without the plain tree paying anything for it.\nThe C# AVL tree allocated a new path array on every attach and detach; it\nnow reuses one buffer per tree, which TreeAllocationTests proves by\nmeasuring zero allocated bytes for every tree.",
+    "timestamp": "2026-11-29T16:24:20Z"
+  },
+  {
+    "sha": "f2173e0ae612a1fbe250db4860d63898d8122f19",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/f2173e0ae612a1fbe250db4860d63898d8122f19",
+    "message": "Split the test trees into plain trees and inspectable inheritors\n\nSizeBalancedTree, RecursionlessSizeBalancedTree and\nSizedAndThreadedAVLBalancedTree of the tests are now plain storage, as a\nuser of the library would write them. Rotation and size read counting,\nthe rotation log and the inspection helpers live only in the\nInspectable* inheritors (C#) and in the InspectableTree CRTP decorator\n(C++), which the balance, rotation and edge case tests use. Static\nasserts check that the plain C++ tree is exactly its nodes plus root and\ncount, so nothing is paid for inspection.",
+    "timestamp": "2026-11-29T16:24:20Z"
+  },
+  {
+    "sha": "7ebf8c686467496ad5e0fc5376fe130c724ef65c",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/7ebf8c686467496ad5e0fc5376fe130c724ef65c",
+    "message": "Benchmark tree lookup and all four doubly linked lists in C#",
+    "timestamp": "2026-11-29T16:24:20Z"
+  },
+  {
+    "sha": "7491365ad4c42aa6c422b9adb1a2c3bdd8dcc36b",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/7491365ad4c42aa6c422b9adb1a2c3bdd8dcc36b",
+    "message": "Benchmark tree lookup, storage and all four lists in C++ and count allocations\n\nThe C++ benchmarks are registered under the same group, structure and\nparameter names as their C# counterparts, so one renderer can compare\nthem, and report the bytes allocated per iteration through a counting\nglobal operator new. The same counter backs new TreeAllocationTests,\nwhich check that the plain trees allocate nothing per attach and detach\nonce warmed up, as the C# TreeAllocationTests do.",
+    "timestamp": "2026-11-29T16:29:22Z"
+  },
+  {
+    "sha": "b0f9e553ef4106defc4f0673ff1b92ca0db91589",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/b0f9e553ef4106defc4f0673ff1b92ca0db91589",
+    "message": "Benchmark the storage of every tree and list in C#",
+    "timestamp": "2026-11-29T16:32:18Z"
+  },
+  {
+    "sha": "562163a2d7cfd59c480e64e61696877b992df3ea",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/562163a2d7cfd59c480e64e61696877b992df3ea",
+    "message": "Prove that trees hold as many nodes as their element type can count and bound the AVL path\n\nByte trees of all three kinds now hold the nodes 1..255 in both languages.\nThe C++ AVL tree keeps its path in a std::array and writes it with at(), so a\ntree deeper than any AVL tree, which only other code can link, throws\nstd::out_of_range instead of writing past the stack array (GCC warned about\nthat for byte trees). C# already threw IndexOutOfRangeException; tests now\nprove both. The dead USEARRAYPOOL branches are gone.",
+    "timestamp": "2026-11-29T16:52:28Z"
+  },
+  {
+    "sha": "5b9344feab528f47b6af0fd169e27526a889c55c",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/5b9344feab528f47b6af0fd169e27526a889c55c",
+    "message": "Render the benchmark results into README and document memory and limits\n\nThe Benchmarks workflow normalizes the BenchmarkDotNet and Google Benchmark\nJSON into benchmarks/results.json and renders it into README between markers,\nshows the tables in the run summary and, with commit-results, commits both.\nThe README check workflow tests the renderer and fails when README does not\nshow the committed results. README now compares the structures, describes\ntheir memory per node and besides the nodes, and lists their limits.",
+    "timestamp": "2026-11-29T16:54:43Z"
+  },
+  {
+    "sha": "ebebbec482a69b6ab369db1c6cc2d602a267b122",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/ebebbec482a69b6ab369db1c6cc2d602a267b122",
+    "message": "Ship the README with the benchmark results in both NuGet packages\n\nThe C++ package now carries README.md like the C# package, and both package\nchecks fail when README.md lacks the benchmark section. Both descriptions say\nwhat README.md compares.",
+    "timestamp": "2026-11-29T16:56:10Z"
+  },
+  {
+    "sha": "47bd4ee1d377cd4402755a17caba5ce62642dd84",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/47bd4ee1d377cd4402755a17caba5ce62642dd84",
+    "message": "TEMPORARY: run the benchmarks on push to measure the README results",
+    "timestamp": "2026-11-29T16:56:34Z"
+  },
+  {
+    "sha": "77f2bd29596f145311f3740fac666fa0edcd9af1",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/77f2bd29596f145311f3740fac666fa0edcd9af1",
+    "message": "Count the nothrow allocations so AddressSanitizer sees matching new and delete\n\nGoogleTest sorts the tests with std::stable_sort, which allocates its\nbuffer with the nothrow operator new and frees it with operator delete.\nThe test executable replaced operator delete with free but left the\nnothrow operator new to the standard library, so the sanitizer job\naborted with alloc-dealloc-mismatch before the first test.",
+    "timestamp": "2026-11-29T20:11:09Z"
+  },
+  {
+    "sha": "71f99647f7cf6a2d9805f8c0ca78a43c667f64f6",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/71f99647f7cf6a2d9805f8c0ca78a43c667f64f6",
+    "message": "Show the measured benchmark results in README and choose structures by them\n\nThe Benchmarks workflow run 46286800162 measured C# and C++ on the same\nrunner. AVL attaches and detaches in 0.4-0.75 of the size balanced tree's\ntime but searches 1.06-2.1 times as long; the recursive size balanced\ntree is faster than the recursionless one. The guide now follows these\nnumbers instead of preferring the recursionless tree.",
+    "timestamp": "2026-11-29T20:14:00Z"
+  },
+  {
+    "sha": "bac2d1a671b2bd336ef98c0ac6c270479af208fe",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/bac2d1a671b2bd336ef98c0ac6c270479af208fe",
+    "message": "Run the benchmarks only on request again\n\nReverts the temporary push trigger of 47bd4ee now that README holds the\nmeasured results.",
+    "timestamp": "2026-11-29T20:14:00Z"
+  },
+  {
+    "sha": "37e9bc36939a16682963414b49c2659833737dc8",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/37e9bc36939a16682963414b49c2659833737dc8",
+    "message": "Count found nodes without a filtering branch in the search benchmark\n\nAddresses the CodeQL note about the implicit filter without adding LINQ\ndelegates to the measured loop.",
+    "timestamp": "2026-11-29T20:14:00Z"
+  },
+  {
+    "sha": "65c7d8f020b2638621807afe7ad0fa5b08566005",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/65c7d8f020b2638621807afe7ad0fa5b08566005",
+    "message": "Name the StringBuilder parameters stringBuilder instead of sb\n\nSelf-documented names with full words, as code-architecture-principles\nasks; the parameter is only renamed, so positional callers are unaffected.",
+    "timestamp": "2026-11-29T20:17:12Z"
+  },
+  {
+    "sha": "d31361cef219ccd4bf7d76f12d42714f4d91a963",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/d31361cef219ccd4bf7d76f12d42714f4d91a963",
+    "message": "Wrap README prose at 80 columns and lint it with markdownlint\n\nThe renderer wraps the generated benchmark prose, uses level 3 headings under\nthe section and * bullets, and .markdownlint.json states the line length the\nREADME keeps, so Codacy's markdownlint reports nothing.",
+    "timestamp": "2026-11-29T20:25:50Z"
+  },
+  {
+    "sha": "343b01fd2ca15d1ee4bcd6bd1fe6b2e40ee3d4c2",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/343b01fd2ca15d1ee4bcd6bd1fe6b2e40ee3d4c2",
+    "message": "Make RotationDetector a class so its state is not copied\n\nA mutable struct kept in a readonly field would be copied on every call; the\ninspectable trees now keep one detector instance.",
+    "timestamp": "2026-11-29T20:25:50Z"
+  },
+  {
+    "sha": "feaf05afd524e0e1439f142ca97e49e30cbc775d",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/feaf05afd524e0e1439f142ca97e49e30cbc775d",
+    "message": "Return roots from the benchmark helpers and document the ref root API\n\nThe benchmark helpers no longer take the root by reference. The library keeps\nref roots on purpose: the inheritor owns the storage of the root and the trees\nupdate it in place, so SonarC# S3874 is suppressed with that justification.",
+    "timestamp": "2026-11-29T20:25:50Z"
+  },
+  {
+    "sha": "2b85fd2242e248340d6ac2ee12cc5faca502c4e4",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/2b85fd2242e248340d6ac2ee12cc5faca502c4e4",
+    "message": "Keep the balancing helpers and path buffers of the trees private\n\nInheritors implement the node accessors and may use the rotations,\nRebuildComplete and GetMaximumBalancedHeight; the Maintain steps and the\nreused path buffers are implementation details that no inheritor needs, so\nthey are private again in C# and C++. This also removes the 13 SonarC# S3874\nissues Codacy reported on the new ref-taking helpers.",
+    "timestamp": "2026-11-29T20:33:18Z"
+  },
+  {
+    "sha": "19164d8ee86b276340cc86003d3c27ced5925d10",
+    "url": "https://github.com/linksplatform/Collections.Methods/commit/19164d8ee86b276340cc86003d3c27ced5925d10",
+    "message": "Add an experiment that runs SonarC# on the library as Codacy does\n\ndotnet build experiments/sonar reports S3874 and the other SonarC# rules\nlocally, so Codacy findings can be reproduced before pushing.",
+    "timestamp": "2026-11-29T20:33:18Z"
+  }
+]

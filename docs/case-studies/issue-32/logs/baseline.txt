@@ -1,0 +1,31 @@
+   Compiling platform-trees v0.2.0 (/tmp/gh-issue-solver-1796014965949)
+warning: unused import: `RecursiveSizeBalancedTree`
+ --> tests/tree_balance_tests.rs:4:49
+  |
+4 | use platform_trees::{IterativeSizeBalancedTree, RecursiveSizeBalancedTree};
+  |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `platform-trees` (test "tree_balance_tests") generated 1 warning (run `cargo fix --test "tree_balance_tests" -p platform-trees` to apply 1 suggestion)
+    Finished `test` profile [unoptimized] target(s) in 0.64s
+     Running tests/tree_balance_tests.rs (target/debug/deps/tree_balance_tests-2d30e68659e507bf)
+
+running 1 test
+test interleaved_attachments_keep_every_subtree_balanced ... FAILED
+
+failures:
+
+---- interleaved_attachments_keep_every_subtree_balanced stdout ----
+
+thread 'interleaved_attachments_keep_every_subtree_balanced' (4316) panicked at tests/tree_balance_tests.rs:18:9:
+node 3 violates Chen's invariant
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    interleaved_attachments_keep_every_subtree_balanced
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--test tree_balance_tests`

@@ -11,6 +11,7 @@ description = """
 Trees methods for linksplatform
 """
 readme = "README.md"
+exclude = ["docs/case-studies/issue-32/evidence/**"]
 keywords = ["trees", "linksplatform", "data-structures"]
 categories = ["data-structures"]
 
