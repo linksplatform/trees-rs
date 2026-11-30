@@ -300,9 +300,10 @@ jobs:
         run: cargo build --release --verbose
 
       - name: Check package
+        shell: bash
         run: |
           cargo package --locked --list > "$RUNNER_TEMP/package-files.txt"
-          rg --line-regexp 'README\.md' "$RUNNER_TEMP/package-files.txt"
+          grep -Fx 'README.md' "$RUNNER_TEMP/package-files.txt"
           sed -n '/^<!-- benchmark-results-start -->$/,/^<!-- benchmark-results-end -->$/p' README.md |
             sed '1d;$d' |
             diff -u docs/case-studies/issue-32/logs/benchmarks.md -

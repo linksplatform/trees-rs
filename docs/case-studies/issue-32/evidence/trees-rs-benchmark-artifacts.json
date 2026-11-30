@@ -1,0 +1,22 @@
+[
+  {
+    "archive_download_url": "https://api.github.com/repos/linksplatform/trees-rs/actions/artifacts/15349992882/zip",
+    "created_at": "2026-11-30T05:33:34Z",
+    "digest": "sha256:1dbccf6aa3c1441a5930f951cb5a81995133c5b864acb3b02ded2a8d755741c8",
+    "expired": false,
+    "expires_at": "2027-02-28T05:33:16Z",
+    "id": 15349992882,
+    "name": "collection-benchmarks",
+    "node_id": "MDg6QXJ0aWZhY3QxNTM0OTk5Mjg4Mg==",
+    "size_in_bytes": 627,
+    "updated_at": "2026-11-30T05:33:34Z",
+    "url": "https://api.github.com/repos/linksplatform/trees-rs/actions/artifacts/15349992882",
+    "workflow_run": {
+      "head_branch": "issue-32-a9d8fedbb6a8",
+      "head_repository_id": 518474654,
+      "head_sha": "0b40e154a990aec6bd4cf661cbe4a36724f020f2",
+      "id": 46360357254,
+      "repository_id": 518474654
+    }
+  }
+]
